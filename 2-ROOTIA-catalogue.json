@@ -1,0 +1,599 @@
+{
+  "version": 1,
+  "generated_by": "tool/build_manifest.dart",
+  "note": "Every item is reviewed and age-classified before publication. Publishing this file lets installed apps refresh their catalogue without a new APK.",
+  "items": [
+    {
+      "id": "c01",
+      "title_ar": "حكايات جدو: الأرنب الشجاع",
+      "title_en": "Grandpa tales: the brave rabbit",
+      "desc_ar": "قصة قصيرة عن أرنب صغير بيتعلم إن الشجاعة مش في الصوت العالي.",
+      "desc_en": "A short story about a small rabbit learning that courage is not loud.",
+      "category": "stories",
+      "min_band": "junior",
+      "minutes": 7,
+      "source": "مكتبة ROOTIA",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "قصص",
+        "أخلاق",
+        "صوت وصورة"
+      ],
+      "tags_en": [
+        "stories",
+        "values",
+        "read-aloud"
+      ]
+    },
+    {
+      "id": "c02",
+      "title_ar": "حكاية الغابة المسحورة",
+      "title_en": "The enchanted forest",
+      "desc_ar": "قصة فيها أصوات غريبة وظلّ في الضلمة، ممكن تقلق الأطفال الصغيرين.",
+      "desc_en": "A story with strange sounds and a shadow in the dark that can unsettle younger kids.",
+      "category": "stories",
+      "min_band": "junior",
+      "minutes": 11,
+      "source": "مكتبة ROOTIA",
+      "risks": [
+        "scary"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "قصص",
+        "خيال"
+      ],
+      "tags_en": [
+        "stories",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "c03",
+      "title_ar": "اتعلم الحروف باللعب",
+      "title_en": "Learn the alphabet by playing",
+      "desc_ar": "لعبة تفاعلية للحروف والأصوات، مناسبة لأول سنين المدرسة.",
+      "desc_en": "An interactive letters and sounds game for the first school years.",
+      "category": "learning",
+      "min_band": "junior",
+      "minutes": 9,
+      "source": "ROOTIA Learn",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "حروف",
+        "تفاعلي"
+      ],
+      "tags_en": [
+        "letters",
+        "interactive"
+      ]
+    },
+    {
+      "id": "c04",
+      "title_ar": "ليه السما زرقا؟",
+      "title_en": "Why is the sky blue?",
+      "desc_ar": "شرح بسيط بالصور لضوء الشمس وطبقات الهوا.",
+      "desc_en": "A simple picture explanation of sunlight and the air.",
+      "category": "science",
+      "min_band": "junior",
+      "minutes": 6,
+      "source": "ROOTIA Science",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "فضول",
+        "علوم"
+      ],
+      "tags_en": [
+        "curiosity",
+        "science"
+      ]
+    },
+    {
+      "id": "c05",
+      "title_ar": "ارسم قطة في ٥ خطوات",
+      "title_en": "Draw a cat in 5 steps",
+      "desc_ar": "خطوة بخطوة بالرصاص، من غير أدوات غالية.",
+      "desc_en": "Step by step with a pencil, no expensive tools.",
+      "category": "art",
+      "min_band": "junior",
+      "minutes": 12,
+      "source": "ROOTIA Art",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "رسم",
+        "خطوة بخطوة"
+      ],
+      "tags_en": [
+        "drawing",
+        "step by step"
+      ]
+    },
+    {
+      "id": "c06",
+      "title_ar": "لعبة الذاكرة بالأشكال",
+      "title_en": "Shape memory game",
+      "desc_ar": "لعبة ذاكرة بسيطة بوقت قصير، بدون إعلانات.",
+      "desc_en": "A simple, ad-free memory game with short rounds.",
+      "category": "games",
+      "min_band": "junior",
+      "minutes": 8,
+      "source": "ROOTIA Play",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "ذاكرة",
+        "بدون إعلانات"
+      ],
+      "tags_en": [
+        "memory",
+        "ad-free"
+      ]
+    },
+    {
+      "id": "c07",
+      "title_ar": "أناشيد الصباح",
+      "title_en": "Morning songs",
+      "desc_ar": "أناشيد قصيرة للحركة والغناء.",
+      "desc_en": "Short songs for movement and singing.",
+      "category": "music",
+      "min_band": "junior",
+      "minutes": 10,
+      "source": "ROOTIA Music",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "أناشيد",
+        "حركة"
+      ],
+      "tags_en": [
+        "songs",
+        "movement"
+      ]
+    },
+    {
+      "id": "c08",
+      "title_ar": "أساسيات كرة القدم للمبتدئين",
+      "title_en": "Football basics for beginners",
+      "desc_ar": "تحكم في الكورة وتمرير، تمارين في مكان صغير.",
+      "desc_en": "Ball control and passing drills in a small space.",
+      "category": "sports",
+      "min_band": "junior",
+      "minutes": 14,
+      "source": "ROOTIA Sports",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "كرة قدم",
+        "تمارين"
+      ],
+      "tags_en": [
+        "football",
+        "drills"
+      ]
+    },
+    {
+      "id": "c09",
+      "title_ar": "شرح الكسور بالأشكال",
+      "title_en": "Fractions with shapes",
+      "desc_ar": "شرح الكسور بالبيتزا والأشكال، مناسب لخامسة وساتة ابتدائي.",
+      "desc_en": "Fractions explained with pizza and shapes for primary school.",
+      "category": "learning",
+      "min_band": "junior",
+      "minutes": 13,
+      "source": "ROOTIA Learn",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "رياضيات",
+        "كسور"
+      ],
+      "tags_en": [
+        "maths",
+        "fractions"
+      ]
+    },
+    {
+      "id": "c10",
+      "title_ar": "رحلة داخل جسم الإنسان",
+      "title_en": "A trip inside the human body",
+      "desc_ar": "شرح مبسّط للقلب والتنفس بالرسوم المتحركة.",
+      "desc_en": "A simple animation of the heart and breathing.",
+      "category": "science",
+      "min_band": "middle",
+      "minutes": 16,
+      "source": "ROOTIA Science",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "أحياء",
+        "رسوم"
+      ],
+      "tags_en": [
+        "biology",
+        "animation"
+      ]
+    },
+    {
+      "id": "c11",
+      "title_ar": "سكراتش: أول لعبة ليك",
+      "title_en": "Scratch: your first game",
+      "desc_ar": "تبني لعبة بسيطة بالسحب والإفلات في ٢٠ دقيقة.",
+      "desc_en": "Build a simple drag-and-drop game in 20 minutes.",
+      "category": "coding",
+      "min_band": "middle",
+      "minutes": 20,
+      "source": "ROOTIA Code",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "برمجة",
+        "مشروع"
+      ],
+      "tags_en": [
+        "coding",
+        "project"
+      ]
+    },
+    {
+      "id": "c12",
+      "title_ar": "أساسيات الرسم الرقمي",
+      "title_en": "Digital drawing basics",
+      "desc_ar": "الطبقات والفرش على تاب أو موبايل.",
+      "desc_en": "Layers and brushes on a tablet or phone.",
+      "category": "art",
+      "min_band": "middle",
+      "minutes": 18,
+      "source": "ROOTIA Art",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "رسم",
+        "تابلت"
+      ],
+      "tags_en": [
+        "drawing",
+        "tablet"
+      ]
+    },
+    {
+      "id": "c13",
+      "title_ar": "لعبة بناء مدينة",
+      "title_en": "City builder game",
+      "desc_ar": "لعبة بناء مدينة مجانية، بس فيها إعلانات وشراء داخلي.",
+      "desc_en": "A free city-building game, but with ads and in-app purchases.",
+      "category": "games",
+      "min_band": "middle",
+      "minutes": 25,
+      "source": "ROOTIA Play",
+      "risks": [
+        "ads"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "بناء",
+        "محتاج حساب"
+      ],
+      "tags_en": [
+        "building",
+        "account needed"
+      ]
+    },
+    {
+      "id": "c14",
+      "title_ar": "اتعلم إيقاع الطبلة",
+      "title_en": "Learn a drum rhythm",
+      "desc_ar": "إيقاع مصري بسيط بإيديك على الترابيزة.",
+      "desc_en": "A simple Egyptian rhythm with your hands on a table.",
+      "category": "music",
+      "min_band": "middle",
+      "minutes": 11,
+      "source": "ROOTIA Music",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "إيقاع",
+        "موسيقى"
+      ],
+      "tags_en": [
+        "rhythm",
+        "music"
+      ]
+    },
+    {
+      "id": "c15",
+      "title_ar": "تمارين ١٠ دقايق في البيت",
+      "title_en": "10-minute home workout",
+      "desc_ar": "تمارين خفيفة من غير أدوات.",
+      "desc_en": "Light exercise with no equipment.",
+      "category": "sports",
+      "min_band": "middle",
+      "minutes": 10,
+      "source": "ROOTIA Sports",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "لياقة",
+        "بيت"
+      ],
+      "tags_en": [
+        "fitness",
+        "home"
+      ]
+    },
+    {
+      "id": "c16",
+      "title_ar": "تحدي الفيديو الفيروسي",
+      "title_en": "The viral video challenge",
+      "desc_ar": "محتوى قصير سريع فيه طلبات شراء وروابط دعوة.",
+      "desc_en": "Fast short clips with purchase prompts and invite links.",
+      "category": "games",
+      "min_band": "middle",
+      "minutes": 3,
+      "source": "محتوى خارجي",
+      "risks": [
+        "ads",
+        "fastPacing"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "تريند",
+        "قصير"
+      ],
+      "tags_en": [
+        "trend",
+        "shorts"
+      ]
+    },
+    {
+      "id": "c17",
+      "title_ar": "غرفة دردشة مع غرباء",
+      "title_en": "Chat room with strangers",
+      "desc_ar": "غرفة مفتوحة بتعرّفك على ناس مش معروفين.",
+      "desc_en": "An open room that connects you with unknown people.",
+      "category": "games",
+      "min_band": "teen",
+      "minutes": 30,
+      "source": "محتوى خارجي",
+      "risks": [
+        "strangerContact"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "دردشة",
+        "أونلاين"
+      ],
+      "tags_en": [
+        "chat",
+        "online"
+      ]
+    },
+    {
+      "id": "c18",
+      "title_ar": "بايثون للمبتدئين",
+      "title_en": "Python for beginners",
+      "desc_ar": "أول ٥ دروس في بايثون مع تمارين.",
+      "desc_en": "The first 5 Python lessons with exercises.",
+      "category": "coding",
+      "min_band": "teen",
+      "minutes": 40,
+      "source": "ROOTIA Code",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "بايثون",
+        "كورس"
+      ],
+      "tags_en": [
+        "python",
+        "course"
+      ]
+    },
+    {
+      "id": "c19",
+      "title_ar": "مقدمة في الفضاء والثقوب السوداء",
+      "title_en": "Intro to space and black holes",
+      "desc_ar": "شرح الجاذبية والثقوب السوداء بمستوى ثانوي.",
+      "desc_en": "Gravity and black holes at secondary-school level.",
+      "category": "science",
+      "min_band": "teen",
+      "minutes": 22,
+      "source": "ROOTIA Science",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "فلك",
+        "فيزياء"
+      ],
+      "tags_en": [
+        "astronomy",
+        "physics"
+      ]
+    },
+    {
+      "id": "c20",
+      "title_ar": "شوتر فضائي",
+      "title_en": "Space shooter",
+      "desc_ar": "لعبة تصويب فيها قتال، مصنّفة ١٦+.",
+      "desc_en": "A shooting game with combat, rated 16+.",
+      "category": "games",
+      "min_band": "teen",
+      "minutes": 35,
+      "source": "محتوى خارجي",
+      "risks": [
+        "violence"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "أكشن",
+        "١٦+"
+      ],
+      "tags_en": [
+        "action",
+        "16+"
+      ]
+    },
+    {
+      "id": "c21",
+      "title_ar": "رواية: أسرار المدينة",
+      "title_en": "Novel: city secrets",
+      "desc_ar": "رواية بوليسية فيها موضوعات كبيرة وجرائم.",
+      "desc_en": "A crime novel with heavier themes.",
+      "category": "stories",
+      "min_band": "teen",
+      "minutes": 45,
+      "source": "مكتبة ROOTIA",
+      "risks": [
+        "mature"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "رواية",
+        "بوليسي"
+      ],
+      "tags_en": [
+        "novel",
+        "crime"
+      ]
+    },
+    {
+      "id": "c22",
+      "title_ar": "إزاي تكسب من الإنترنت؟",
+      "title_en": "How to earn online?",
+      "desc_ar": "فيديو بيوعد بأرباح سريعة وبيطلب بيانات ودفع مقدم.",
+      "desc_en": "A video promising fast money that asks for details and an upfront fee.",
+      "category": "learning",
+      "min_band": "teen",
+      "minutes": 12,
+      "source": "محتوى خارجي",
+      "risks": [
+        "ads"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "مصاري",
+        "وعود"
+      ],
+      "tags_en": [
+        "money",
+        "promises"
+      ]
+    },
+    {
+      "id": "c23",
+      "title_ar": "مراجعة النسبة والتناسب",
+      "title_en": "Ratio and proportion revision",
+      "desc_ar": "مراجعة سريعة بأمثلة من الحياة اليومية.",
+      "desc_en": "A quick revision with everyday examples.",
+      "category": "learning",
+      "min_band": "middle",
+      "minutes": 15,
+      "source": "ROOTIA Learn",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "رياضيات",
+        "مراجعة"
+      ],
+      "tags_en": [
+        "maths",
+        "revision"
+      ]
+    },
+    {
+      "id": "c24",
+      "title_ar": "مشروع صغير: صفحة ويب باسمك",
+      "title_en": "Mini project: a web page with your name",
+      "desc_ar": "HTML وCSS في ساعة، وتطلع صفحة حقيقية.",
+      "desc_en": "HTML and CSS in an hour, ending with a real page.",
+      "category": "coding",
+      "min_band": "middle",
+      "minutes": 55,
+      "source": "ROOTIA Code",
+      "risks": [],
+      "reviewed": true,
+      "tags_ar": [
+        "ويب",
+        "مشروع"
+      ],
+      "tags_en": [
+        "web",
+        "project"
+      ]
+    },
+    {
+      "id": "c25",
+      "title_ar": "لعبة أونلاين فيها شات مفتوح",
+      "title_en": "Online game with an open chat",
+      "desc_ar": "لعبة أونلاين مجانية فيها شات مفتوح مع لاعبين مش معروفين وإعلانات.",
+      "desc_en": "A free online game with an open chat to unknown players and ads.",
+      "category": "games",
+      "min_band": "middle",
+      "minutes": 30,
+      "source": "محتوى خارجي",
+      "risks": [
+        "strangerContact",
+        "ads"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "أونلاين",
+        "دردشة"
+      ],
+      "tags_en": [
+        "online",
+        "chat"
+      ]
+    },
+    {
+      "id": "c26",
+      "title_ar": "فيديو مقالب وتريندات",
+      "title_en": "Prank and trend clips",
+      "desc_ar": "مقاطع قصيرة سريعة فيها مقالب مرعبة وصراخ.",
+      "desc_en": "Fast short clips with scary pranks and shouting.",
+      "category": "games",
+      "min_band": "junior",
+      "minutes": 4,
+      "source": "محتوى خارجي",
+      "risks": [
+        "scary",
+        "fastPacing"
+      ],
+      "reviewed": true,
+      "tags_ar": [
+        "تريند",
+        "مقالب"
+      ],
+      "tags_en": [
+        "trend",
+        "pranks"
+      ]
+    },
+    {
+      "id": "r01",
+      "title_ar": "كامينانديز: دراما اللاما (فيلم قصير)",
+      "title_en": "Caminandes: Llama Drama (short film)",
+      "desc_ar": "فيلم رسوم متحركة قصير من غير كلام، عن لاما عايز يعدّي طريق فيه عربيات، وفيه مقالب بسيطة. مفيش حوار ولا عنف، بس الطريق والزحمة هما فكرة الفيلم.",
+      "desc_en": "A wordless short about a llama trying to cross a busy road, with simple slapstick. No dialogue and no violence, though traffic is the whole premise.",
+      "category": "stories",
+      "min_band": "junior",
+      "minutes": 2,
+      "source": "Caminandes (Blender Institute) — CC BY 3.0",
+      "risks": [],
+      "reviewed": true,
+      "video_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.480p.vp9.webm",
+      "credit": "Pablo Vazquez, Beorn Leonard, Francesco Siddi; music and sound: Jan Morgenstern — CC BY 3.0",
+      "tags_ar": [
+        "رسوم متحركة",
+        "مفتوح الترخيص"
+      ],
+      "tags_en": [
+        "animation",
+        "open licence"
+      ]
+    }
+  ]
+}
