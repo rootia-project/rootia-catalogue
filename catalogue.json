@@ -571,29 +571,6 @@
         "trend",
         "pranks"
       ]
-    },
-    {
-      "id": "r01",
-      "title_ar": "كامينانديز: دراما اللاما (فيلم قصير)",
-      "title_en": "Caminandes: Llama Drama (short film)",
-      "desc_ar": "فيلم رسوم متحركة قصير من غير كلام، عن لاما عايز يعدّي طريق فيه عربيات، وفيه مقالب بسيطة. مفيش حوار ولا عنف، بس الطريق والزحمة هما فكرة الفيلم.",
-      "desc_en": "A wordless short about a llama trying to cross a busy road, with simple slapstick. No dialogue and no violence, though traffic is the whole premise.",
-      "category": "stories",
-      "min_band": "junior",
-      "minutes": 2,
-      "source": "Caminandes (Blender Institute) — CC BY 3.0",
-      "risks": [],
-      "reviewed": true,
-      "video_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.480p.vp9.webm",
-      "credit": "Pablo Vazquez, Beorn Leonard, Francesco Siddi; music and sound: Jan Morgenstern — CC BY 3.0",
-      "tags_ar": [
-        "رسوم متحركة",
-        "مفتوح الترخيص"
-      ],
-      "tags_en": [
-        "animation",
-        "open licence"
-      ]
     }
   ]
 }
