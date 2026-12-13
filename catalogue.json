@@ -611,6 +611,206 @@
         "trend",
         "pranks"
       ]
+    },
+    {
+      "id": "m01",
+      "title_ar": "تلسكوب جيمس ويب: مداره في الفضاء",
+      "title_en": "James Webb telescope: its orbit in space",
+      "desc_ar": "رحلة قصيرة توضّح إزاي التلسكوب بيلف حوالين الشمس بعيد عن الأرض، وإزاي بيفضل في مكان ثابت بالنسبة للأرض والشمس.",
+      "desc_en": "A short journey showing how the telescope circles the Sun far from Earth, and how it stays in a fixed place relative to Earth and the Sun.",
+      "category": "science",
+      "min_band": "middle",
+      "minutes": 1,
+      "source": "ناسا (ملك عام)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "NASA Goddard Space Flight Center — public domain (US government work), via Wikimedia Commons: File:Animation Of Webb's Orbit.webm",
+      "asset_path": "assets/media/webb_orbit.webm",
+      "seconds": 19,
+      "tab": "video",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m02",
+      "title_ar": "إزاي نرسم الكورة الأرضية على ورقة؟",
+      "title_en": "How do we flatten a globe onto paper?",
+      "desc_ar": "الكرة الأرضية بتتفك لشكل مسطّح وبعدين ترجع تاني. ده شرح بصري لمشكلة حقيقية في الخرايط: إزاي نرسم حاجة مدوّرة على ورقة مسطحة.",
+      "desc_en": "The globe unfolds into a flat shape and folds back again: a visual explanation of a real map problem, how to draw something round on flat paper.",
+      "category": "science",
+      "min_band": "middle",
+      "minutes": 1,
+      "source": "كريس رايوالت (CC0)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "Chris Rywalt — CC0, via Wikimedia Commons: File:Dymaxion 2003 animation small1.webm",
+      "asset_path": "assets/media/dymaxion_map.webm",
+      "seconds": 17,
+      "tab": "video",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m03",
+      "title_ar": "القمر بيعدّي قدام الشمس",
+      "title_en": "The Moon passing in front of the Sun",
+      "desc_ar": "تسجيل حقيقي من كاميرا في الفضاء للقمر وهو بيعدّي قدام الشمس. لاحظ قد إيه القمر صغير قدامها.",
+      "desc_en": "Real footage from a camera in space of the Moon crossing in front of the Sun. Notice how small the Moon looks against it.",
+      "category": "science",
+      "min_band": "junior",
+      "minutes": 1,
+      "source": "ناسا (ملك عام)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "NASA — public domain (US government work), via Wikimedia Commons: File:Moon transit of sun large.ogv",
+      "asset_path": "assets/media/moon_transit.webm",
+      "seconds": 8,
+      "tab": "reels",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m04",
+      "title_ar": "بركان من الفضاء",
+      "title_en": "A volcano seen from space",
+      "desc_ar": "صورة من محطة الفضاء الدولية لبركان في المحيط وهو بيطلع دخان وبخار. مفيش نار ظاهرة، اللي بتشوفه سحابة عالية جداً.",
+      "desc_en": "A view from the International Space Station of a volcano in the ocean sending up smoke and steam. There is no visible fire; what you see is a very tall cloud.",
+      "category": "science",
+      "min_band": "middle",
+      "minutes": 1,
+      "source": "طاقم محطة الفضاء الدولية / ناسا (ملك عام)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "ISS Crew Earth Observations, Image Science & Analysis Laboratory, NASA Johnson Space Center — public domain, via Wikimedia Commons: File:Sarychev Peak eruption on 12 June 2009, oblique satellite view.ogv",
+      "asset_path": "assets/media/volcano_satellite.webm",
+      "seconds": 8,
+      "tab": "reels",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m05",
+      "title_ar": "المشتري وهو بيلف",
+      "title_en": "Jupiter turning",
+      "desc_ar": "صورة متحركة للمشتري من تلسكوب هابل. الخطوط اللي بتشوفها سُحب، والبُقعة الكبيرة عاصفة أكبر من الأرض.",
+      "desc_en": "An animation of Jupiter from the Hubble telescope. The bands are clouds, and the big spot is a storm wider than Earth.",
+      "category": "science",
+      "min_band": "junior",
+      "minutes": 1,
+      "source": "ناسا ووكالة الفضاء الأوروبية (ملك عام)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "NASA, ESA, A. Simon (Goddard Space Flight Center), M.H. Wong (University of California, Berkeley) — public domain, via Wikimedia Commons: File:Jupiter-HubbleSpaceTelescope-Animation-20190823.webm",
+      "asset_path": "assets/media/jupiter_hubble.webm",
+      "seconds": 15,
+      "tab": "reels",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m06",
+      "title_ar": "نجمان بيكسفوا بعض",
+      "title_en": "Two stars eclipsing each other",
+      "desc_ar": "نجمان بيلفوا حوالين بعض، وكل ما واحد يعدّي قدام التاني بيقل نوره. الخط اللي تحت بيرسم النور مع الوقت.",
+      "desc_en": "Two stars orbit each other, and each time one passes in front of the other the light drops. The line underneath plots the brightness over time.",
+      "category": "science",
+      "min_band": "teen",
+      "minutes": 1,
+      "source": "ميريكانتو (CC0)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "Merikanto — CC0, via Wikimedia Commons: File:Algol-type variable binary star animation 8.ogv",
+      "asset_path": "assets/media/algol_eclipse.webm",
+      "seconds": 15,
+      "tab": "reels",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m07",
+      "title_ar": "شكل الكربون في الألماس",
+      "title_en": "How carbon is arranged in a diamond",
+      "desc_ar": "كل نقطة هنا ذرة كربون، وكل خط رابطة بينها. الشكل ده هو السبب في إن الألماس صلب جداً.",
+      "desc_en": "Every dot here is a carbon atom and every line a bond between them. This arrangement is why diamond is so hard.",
+      "category": "science",
+      "min_band": "middle",
+      "minutes": 1,
+      "source": "بريان0918 (ملك عام)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "Brian0918 — public domain, via Wikimedia Commons: File:Diamond stereo animation.ogv",
+      "asset_path": "assets/media/diamond_lattice.webm",
+      "seconds": 12,
+      "tab": "gallery",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
+    },
+    {
+      "id": "m08",
+      "title_ar": "فقرة ظهر حوت في متحف",
+      "title_en": "A whale vertebra in a museum",
+      "desc_ar": "تصوير لعظمة فقرة من حوت في متحف التاريخ الطبيعي. الفقرات دي هي اللي بتخلّي العمود الفقري ينثني من غير ما ينكسر.",
+      "desc_en": "A close look at a whale vertebra in a natural history museum. These bones let a spine bend without breaking.",
+      "category": "science",
+      "min_band": "junior",
+      "minutes": 1,
+      "source": "ديف جاديا (CC0)",
+      "risks": [],
+      "reviewed": true,
+      "credit": "Dev Jadiya — CC0, via Wikimedia Commons: File:Whale Vertebra.webm",
+      "asset_path": "assets/media/whale_vertebra.webm",
+      "seconds": 10,
+      "tab": "gallery",
+      "tags_ar": [
+        "فضاء",
+        "فيديو قصير"
+      ],
+      "tags_en": [
+        "space",
+        "short clip"
+      ]
     }
   ]
 }
